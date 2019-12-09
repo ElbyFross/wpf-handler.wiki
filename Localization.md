@@ -10,22 +10,29 @@
 # Example
 ### XAML
 
-### The code behinde
+### The code behind
 
-* Creating GUI content.
-* Adding the title that will displayed in case if localization key not found via loaded.
-* Adding the key that will be looking into the loaded dictionaries.
+1. Creating GUI content.
+2. Adding the title that will displayed in case if localization key not found via loaded.
+3. Adding the key that will be looking into the loaded dictionaries.
+```
+var content = new GUIContent(){ 
+    DefaultTitle = "Native title", 
+    TitleLocalizationResourseKey = "localizedLableCustomKey" };
+```
 
+4. Binding the content to the button's lable.
+```
+content.BindToLable(localizedButton);  
+```
 
-
-
-    var content = new GUIContent(){ DefaultTitle = "Native title",  TitleLocalizationResourseKey = "localizedLableCustomKey" };
-    
-     content.BindToLable(localizedButton); // Binding the content to the button's lable.
-
-     LocalizationHandler.LoadDictionaries(        
-         new System.Globalization.CultureInfo("en-US"),  // Request english localization as prior.       
-         new System.Globalization.CultureInfo("ru-RU")); // Request russian localization as secondary in case if english not found. 
+5. Requesting english `"en-US"` localization as prior and russian `"ru-RU"` localization as secondary in case if english not found. 
+(You can you any culture code available for the CultureInfo)
+```
+LocalizationHandler.LoadDictionaries(        
+    new CultureInfo("en-US"),
+    new CultureInfo("ru-RU")); 
+```
   
 
 ### Localiztion files
