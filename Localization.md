@@ -53,7 +53,7 @@ xmlns:wpfh="clr-namespace:WpfHandler.UI.Controls;assembly=WpfHandler"
 
 ### The code behind
 
-1. Creating GUI content.
+1. Creating the GUI content.
 2. Adding the title that will displayed in case if localization key not found among the loaded.
 3. Adding the key that will be looking into the loaded dictionaries.
 ```
@@ -104,3 +104,5 @@ The full file's name: `example.lang.ru-RU.xaml`.
 [Localization example project](https://github.com/ElbyFross/wpf-handler/tree/master/Examples/Localization/LocalizationSample)
 
 ### Relative pages
+FlatButton
+GUIContent
