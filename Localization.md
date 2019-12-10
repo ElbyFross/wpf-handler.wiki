@@ -32,7 +32,7 @@ File's name format: `GROUP_NAME.lang.CULTURE_CODE.xaml`
         plugin2\                                 | Folder with resource of the second plugin.
             - plugin2.dll                        | A compiled plugin's dll.
             - plugin2.lang.en-US.xaml            | The localiztion of the plugin's UI elements for english.
-            - plugin2.lang.zh-CN.xaml            | The localiztion of the plugin's UI elements for chinise.
+            - plugin2.lang.zh-CN.xaml            | The localiztion of the plugin's UI elements for chinese.
          
 ```
 
