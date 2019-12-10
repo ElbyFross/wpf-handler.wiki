@@ -65,8 +65,8 @@ var content = new GUIContent(){
 content.BindToLable(localizedButton);  
 ```
 
-5. Requesting english `"en-US"` localization as prior and russian `"ru-RU"` localization as secondary in case if english not found. 
-(You can you any culture code available for the CultureInfo)
+5. Requesting english `"en-US"` localization as prior and russian `"ru-RU"` localization as secondary in case if english one not found. 
+(You can use any culture code available for the `CultureInfo`)
 ```
 LocalizationHandler.LoadDictionaries(        
     new CultureInfo("en-US"),
