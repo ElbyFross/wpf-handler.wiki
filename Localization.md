@@ -37,6 +37,8 @@ File's name format: `GROUP_NAME.lang.CULTURE_CODE.xaml`
 ```
 
 # Example
+In that example we will create the button and add a two languages localization for it.
+
 ### XAML
 1. Adding namspace to get access to WPFH controls.
 ```
