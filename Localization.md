@@ -101,9 +101,8 @@ The full file's name: `example.lang.ru-RU.xaml`.
 ```
 # Links
 ### Projects
-[Localization example project](https://github.com/ElbyFross/wpf-handler/tree/master/Examples/Localization/LocalizationSample)
+* [Localization example project](https://github.com/ElbyFross/wpf-handler/tree/master/Examples/Localization/LocalizationSample)
 
 ### Relative pages
-[FlatButton](https://github.com/ElbyFross/wpf-handler/wiki/FlatButton)
-
-[GUIContent](https://github.com/ElbyFross/wpf-handler/wiki/GUIContent)
+* [FlatButton](https://github.com/ElbyFross/wpf-handler/wiki/FlatButton)
+* [GUIContent](https://github.com/ElbyFross/wpf-handler/wiki/GUIContent)
