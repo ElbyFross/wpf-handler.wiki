@@ -1,4 +1,4 @@
-# How it work
+# How it works
 ## The logic schema
 `Lable` **<** `GUIContent` **<** `RAM: Loaded ".lang." dictionaries` **<** `File system: Localization files`
 
@@ -104,6 +104,6 @@ The full file's name: `example.lang.ru-RU.xaml`.
 [Localization example project](https://github.com/ElbyFross/wpf-handler/tree/master/Examples/Localization/LocalizationSample)
 
 ### Relative pages
-FlatButton
+[FlatButton](https://github.com/ElbyFross/wpf-handler/wiki/FlatButton)
 
-GUIContent
+[GUIContent](https://github.com/ElbyFross/wpf-handler/wiki/GUIContent)
