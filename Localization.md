@@ -106,3 +106,4 @@ The full file's name: `example.lang.ru-RU.xaml`.
 ### Relative pages
 * [FlatButton](https://github.com/ElbyFross/wpf-handler/wiki/FlatButton)
 * [GUIContent](https://github.com/ElbyFross/wpf-handler/wiki/GUIContent)
+* [Plugins](https://github.com/ElbyFross/wpf-handler/wiki/Plugins)
