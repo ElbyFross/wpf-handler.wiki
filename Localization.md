@@ -52,7 +52,7 @@ xmlns:wpfh="clr-namespace:WpfHandler.UI.Controls;assembly=WpfHandler"
 ### The code behind
 
 1. Creating GUI content.
-2. Adding the title that will displayed in case if localization key not found via loaded.
+2. Adding the title that will displayed in case if localization key not found among the loaded.
 3. Adding the key that will be looking into the loaded dictionaries.
 ```
 var content = new GUIContent(){ 
