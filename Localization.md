@@ -28,7 +28,7 @@ File's name format: `GROUP_NAME.lang.CULTURE_CODE.xaml`
             - plugin1.dll                        |
             - devidQ.plugin1.lang.en-US.xaml     | The localiztion of the plugin's UI elements for russian.
             - devidQ.plugin1.lang.ru-RU.xaml     | The localiztion of the plugin's UI elements for english.
-            - devidQ.plugin1.lang.zh-CN.xaml     | The localiztion of the plugin's UI elements for chinise.
+            - devidQ.plugin1.lang.zh-CN.xaml     | The localiztion of the plugin's UI elements for chinese.
         plugin2\                                 | Folder with resource of the second plugin.
             - plugin2.dll                        | A compiled plugin's dll.
             - plugin2.lang.en-US.xaml            | The localiztion of the plugin's UI elements for english.
