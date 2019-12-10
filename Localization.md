@@ -20,19 +20,19 @@ File's name format: `GROUP_NAME.lang.CULTURE_CODE.xaml`
 
 ### Hierarchy example
 ```
-\appFolder                                       | A folder where stored the application.
-    \plugins                                     | The folder where must be plased all plugins resources.
-        vanila\                                  | The folder that will contain default dictionaries.
-            - app.vanila.lang.en-US.xaml         | An english localization for the UI element used on the clear app.
-        plugin1\                                 | A folder that will contain the files relative to the first plugin.
-            - plugin1.dll                        |
-            - devidQ.plugin1.lang.en-US.xaml     | The localiztion of the plugin's UI elements for russian.
-            - devidQ.plugin1.lang.ru-RU.xaml     | The localiztion of the plugin's UI elements for english.
-            - devidQ.plugin1.lang.zh-CN.xaml     | The localiztion of the plugin's UI elements for chinese.
-        plugin2\                                 | Folder with resource of the second plugin.
-            - plugin2.dll                        | A compiled plugin's dll.
-            - plugin2.lang.en-US.xaml            | The localiztion of the plugin's UI elements for english.
-            - plugin2.lang.zh-CN.xaml            | The localiztion of the plugin's UI elements for chinese.
+\appFolder                                    | A folder where stored the application.
+    \plugins                                  | The folder where must be plased all plugins resources.
+        vanila\                               | The folder that will contain default dictionaries.
+            - app.vanila.lang.en-US.xaml      | An english localization for the UI element used on the clear app.
+        plugin1\                              | A folder that will contain the files relative to the first plugin.
+            - plugin1.dll                     |
+            - devidQ.plugin1.lang.en-US.xaml  | The localiztion of the plugin's UI elements for russian.
+            - devidQ.plugin1.lang.ru-RU.xaml  | The localiztion of the plugin's UI elements for english.
+            - devidQ.plugin1.lang.zh-CN.xaml  | The localiztion of the plugin's UI elements for chinese.
+        plugin2\                              | Folder with resource of the second plugin.
+            - plugin2.dll                     | A compiled plugin's dll.
+            - plugin2.lang.en-US.xaml         | The localiztion of the plugin's UI elements for english.
+            - plugin2.lang.zh-CN.xaml         | The localiztion of the plugin's UI elements for chinese.
          
 ```
 
