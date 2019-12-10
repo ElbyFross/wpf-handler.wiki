@@ -98,3 +98,4 @@ The full file's name: `example.lang.ru-RU.xaml`.
 </ResourceDictionary>
 ```
 # Links
+[Localization example project](https://github.com/ElbyFross/wpf-handler/tree/master/Examples/Localization/LocalizationSample)
