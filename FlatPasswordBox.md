@@ -48,6 +48,7 @@ Declaring the brushes relative to the properties.
 
 # Links
 ### Projects
+* [Text fields example](https://github.com/ElbyFross/wpf-handler/tree/master/Examples/Controls%20using/TextFiledControls)
 
 ### Relative pages
 * [How to add localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
