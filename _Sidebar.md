@@ -1,8 +1,12 @@
 ## Getting start
 * [New controls overview](https://github.com/ElbyFross/wpf-handler/wiki/New-controls-overview)
 * [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
-* [A first custom control](https://github.com/ElbyFross/wpf-handler/wiki/first-custom-control)
-* [A first plugin](https://github.com/ElbyFross/wpf-handler/wiki/first-plugin)
+* [Your first custom control](https://github.com/ElbyFross/wpf-handler/wiki/first-custom-control)
+* [Your first plugin](https://github.com/ElbyFross/wpf-handler/wiki/first-plugin)
+* [About auto layout](https://github.com/ElbyFross/wpf-handler/wiki/auto-layout)
+
+## Auto layout
+* [UIDescripotor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
 
 ## Controls
 * [FlatButton](https://github.com/ElbyFross/wpf-handler/wiki/FlatButton)
