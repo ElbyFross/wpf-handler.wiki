@@ -3,9 +3,9 @@
 * [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
 * [Your first custom control](https://github.com/ElbyFross/wpf-handler/wiki/first-custom-control)
 * [Your first plugin](https://github.com/ElbyFross/wpf-handler/wiki/first-plugin)
-* [About auto layout](https://github.com/ElbyFross/wpf-handler/wiki/auto-layout)
 
 ## Auto layout
+* [How it work](https://github.com/ElbyFross/wpf-handler/wiki/auto-layout-hiw)
 * [UIDescripotor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
 
 ## Controls
