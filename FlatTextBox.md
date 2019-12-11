@@ -23,6 +23,14 @@ In that example we will declare the field and it's handler via the code behind.
 ``` 
 ```
 
+## UIDescriptor
+That example shows the way to create an `FlatTextBox` field into the UI built by auto layout handler.
+
+```
+// The string source. 
+// The FlatTextBox control using by default for the all string memebers.
+```
+
 # Custom themes
 Button control will try to load `"FlatTextBox"` resource via `Application.Current.FindResource()`. Using that encounter you can override an applied style.
 
