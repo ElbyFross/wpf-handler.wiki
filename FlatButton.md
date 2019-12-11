@@ -1,5 +1,5 @@
 # Remarks
-The button contol that provides built-in animations and follow the common style for framwork's controls. 
+The button contol that provides built-in animations and follow the common style for framework's controls. 
 
 Implements the `ILable` interface that allow to be dinamycly localyzed by binding to the `GUIContent`.
 
