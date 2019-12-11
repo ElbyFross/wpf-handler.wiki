@@ -18,7 +18,7 @@ In that example we will declare the field at the XAML file and the `TextChanged`
 ```
 
 ## Code behind only
-In that example we will declare the button an it's handler via the code behind.
+In that example we will declare the field and it's handler via the code behind.
 #### C#
 ``` 
 ```
@@ -27,7 +27,7 @@ In that example we will declare the button an it's handler via the code behind.
 Button control will try to load `"FlatTextBox"` resource via `Application.Current.FindResource()`. Using that encounter you can override an applied style.
 
 ## Theme XAML dictionary example
-Overriding dependency properties for FlatButton controls.
+Overriding dependency properties for `FlatTextBox` controls.
 Applying as dynamic resources to have opportunity change them at runtime without reloading styles.
 
 #### XAML
