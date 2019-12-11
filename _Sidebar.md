@@ -7,6 +7,7 @@
 ## Auto layout
 * [How it work](https://github.com/ElbyFross/wpf-handler/wiki/auto-layout-hiw)
 * [UIDescripotor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
+* [Attributes overiview](https://github.com/ElbyFross/wpf-handler/wiki/auto-layout-attr-overiview)
 
 ## Controls
 * [FlatButton](https://github.com/ElbyFross/wpf-handler/wiki/FlatButton)
