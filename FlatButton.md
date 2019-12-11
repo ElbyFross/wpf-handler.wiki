@@ -1,6 +1,7 @@
 # Remarks
-The animated button with the transparent background.
-Implements the `ILable` interface that allow to by dinamycly localyzed by binding to the `GUIContent`.
+The button contol that provides built-in animations and follow the common style for framwork's controls. 
+
+Implements the `ILable` interface that allow to be dinamycly localyzed by binding to the `GUIContent`.
 
 Handle the `FlatButton.Click` event to respond when the user clicks a `FlatButton`.
 
