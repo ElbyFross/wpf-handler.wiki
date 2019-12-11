@@ -1,5 +1,5 @@
 # Remarks
-The text control that follow the common style of framework's controls. Allow to hide the user's input.
+The text control that follow the common style of framework's controls. Allows to hide the user's input.
 
 Compatible with the autolayout conception via the [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor).
 
