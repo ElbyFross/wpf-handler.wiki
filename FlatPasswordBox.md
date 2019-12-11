@@ -23,6 +23,13 @@ In that example we will declare the password field and it's handler via the code
 ``` 
 ```
 
+## UIDescriptor
+That example shows the way to create an `FlatPasswordBox` field into the UI built by auto layout handler.
+
+```
+// The string source.
+```
+
 # Custom themes
 Button control will try to load `"FlatPasswordBox"` resource via `Application.Current.FindResource()`. Using that encounter you can override an applied style.
 
