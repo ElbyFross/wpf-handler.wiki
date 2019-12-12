@@ -51,10 +51,10 @@ You simply remind to localizers that it’s enough to copy the source dictionary
 **More information:** [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
 
 # Links
-#### Projects
+### Projects
 * [Autolayout UI Example]()
 
-#### Relative pages
+### Relative pages
 * [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
 * [GUIContent](https://github.com/ElbyFross/wpf-handler/wiki/GUIContent)
 * [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
