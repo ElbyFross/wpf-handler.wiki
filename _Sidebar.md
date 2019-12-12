@@ -1,10 +1,11 @@
 ## Getting started
 * [New controls overview](https://github.com/ElbyFross/wpf-handler/wiki/New-controls-overview)
 * [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
-***
+
+
 * [Your first custom control]()
 * [Your first plugin]()
-* [You first layout attribute]()
+* [Your first layout attribute]()
 
 ## Auto layout
 * [How it work](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-How-it-works)
