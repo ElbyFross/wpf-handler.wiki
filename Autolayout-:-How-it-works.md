@@ -41,7 +41,7 @@ So your teammates responsible for filling the app can easily change it on their 
 You simply remind to localizers that it’s enough to copy the source dictionary and after renaming it with the target culture code,
 translate the fields described in it.
 
-**Time costs:** 5-20 minutes to explain people that there is no need to remove brackets and rename keys.
+**Time costs:** 5-20 minutes to explain people that there is no need to remove brackets and rename the keys.
 
 **More information:** [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
 ***
