@@ -9,8 +9,8 @@ that half of the elements will now be in another window,
 moreover the other half should has completely different content,
 because the guys from marketing decided that the old one is not friendly enough.
 
-We will not describe the 5 stages that you will go through in case you worked on pure WPF.
-More important to discuss how it would be if the UI will built using WPF tools.
+We will not describe the 5 stages that you will go through in case you worked on pure **WPF**.
+More important to discuss how it would be if the UI will built using **WPFH** tools.
 
 ## How do you'll solve all the problems in 25 minutes?
 
