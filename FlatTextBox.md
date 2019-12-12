@@ -1,15 +1,13 @@
 # Remarks
-The text control that follow the common style of framework's controls.
-
-Compatible with the autolayout conception via the [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor).
-
-Implements the `ILable` interface that allow to be dinamycly localyzed by binding to the `GUIContent`.
-
-Handle the `TextFieldControl.TextChanged` event to respond when the user clicks a `TextFieldControl`.
+* The text control that follow the common style of framework's controls.
+* Compatible with the autolayout conception via the [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor).
+* Implements the `ILable` interface that allow to be dinamycly localyzed by binding to the `GUIContent`.
+* Handle the `TextFieldControl.TextChanged` event to respond when the user changes a `TextFieldControl`.
+* Handle the `IGuiField.ValueChanged` event to respond when the user changes a `TextFieldControl`.
 
 # Examples
 ## XAML + Code behind
-In that example we will declare the field at the XAML file and the `TextChanged` event handler at the code behind.
+In that example we will declare the field at the XAML file and the `ValueChanged` event handler at the code behind.
 #### XAML
 ```
 <Window x:Class="TextFiledControls.MainWindow"
