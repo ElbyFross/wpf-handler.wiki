@@ -15,16 +15,12 @@
 ## Controls
 * [FlatButton](https://github.com/ElbyFross/wpf-handler/wiki/FlatButton)
 * [CatalogButton](https://github.com/ElbyFross/wpf-handler/wiki/CatalogButton)
-***
 * [FlatTextBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatTextBox)
 * [FlatPasswordBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatPasswordBox)
 * [FlatTogglesGroup](https://github.com/ElbyFross/wpf-handler/wiki/FlatTogglesGroup) 
-***
 * [AutoCollection](https://github.com/ElbyFross/wpf-handler/wiki/AutoCollection) 
 * [SelectableGrid](https://github.com/ElbyFross/wpf-handler/wiki/SelectableGrid)
-***
 * [SwitchPanel](https://github.com/ElbyFross/wpf-handler/wiki/SwitchPanel)
-***
 * [Header](https://github.com/ElbyFross/wpf-handler/wiki/Header)
 ***
 * [LogonScreen](https://github.com/ElbyFross/wpf-handler/wiki/LogonScreen)
