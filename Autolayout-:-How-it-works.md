@@ -12,7 +12,7 @@ because the guys from marketing decided that the old one is not friendly enough.
 We will not describe the 5 stages that you will go through in case you worked on pure WPF.
 More important to discuss how it would be if the UI will built using WPF tools.
 
-## How do you'll solve your problems in 25 minutes?
+## How do you'll solve all the problems in 25 minutes?
 
 **Problem:** Some elements not longer belongs to the current UI and should be moved to another one.
 
