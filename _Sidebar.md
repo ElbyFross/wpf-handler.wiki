@@ -5,7 +5,7 @@
 * [Your first plugin](https://github.com/ElbyFross/wpf-handler/wiki/first-plugin)
 
 ## Auto layout
-* [How it work](https://github.com/ElbyFross/wpf-handler/wiki/auto-layout-hiw)
+* [How it work](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-How-it-works)
 * [UIDescripotor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
 * [Attributes overiview](https://github.com/ElbyFross/wpf-handler/wiki/auto-layout-attr-overiview)
 
