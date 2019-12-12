@@ -1,7 +1,7 @@
 # Conception
 The core idea of the **WPFH** is reducing the code amount and providing standardized UI view.
 
-## A case
+## A nightmare
 
 Let's imagine a not too rare case. You spent several days to make up the UI,
 connect its elements to the handlers and when everything is ready, it turns out that the management decided
