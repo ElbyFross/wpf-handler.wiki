@@ -37,14 +37,12 @@ So your teammates responsible for filling the app can easily change it on their 
 ***
 **Problem:** The company decided to expand into new markets and it is necessary to add localization for new languages.
 
-**Solution:** You are a good engineer and everything is alreadunder control. The dynamic content binded to an UI in descriptors works fine with the built-in localization system.
-You simply remind to localizers that it’s enough to copy the source dictionary and after renaming it with the target culture code,
-translate the fields described in it.
+**Solution:** You are a good engineer and everything is under control. The dynamic content binded to an UI in descriptors works fine with the built-in localization system.
+You simply remind to localizers that it’s enough to copy the source dictionary and after renaming it with the target culture code, translate the fields within.
 
 **Time costs:** 5-20 minutes to explain people that there is no need to remove brackets and rename the keys.
 
 **More information:** [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
-***
 
 # Remarks
 
