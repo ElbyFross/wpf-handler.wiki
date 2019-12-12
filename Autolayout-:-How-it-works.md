@@ -1,6 +1,12 @@
 # Conception
-The core idea of the **WPFH** is reducing the code amount and providing standardized UI view.
+The core idea of the **WPFH** is to take a routine tasks instead the developer. 
 
+With WPFH you almost no need to waste your time on layout, localization, scalability, and more other issues that will faced during the normal development. Flexible architecture of the framework allow to take care about all that point.
+
+Still the important rule for the WPFH is that the framework shouldn't cause problems.
+WPFH is just a tools. It's not order you how to develop your app, and allow in any time to override the base way for logic.
+
+# WPFH as problems solver
 ## A developer's nightmare
 
 Let's imagine a not too rare case. You spent several days to make up the UI,
@@ -44,6 +50,11 @@ You simply remind to localizers that it’s enough to copy the source dictionary
 
 **More information:** [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
 
-# Remarks
-
 # Links
+#### Projects
+* [Autolayout UI Example]()
+
+#### Relative pages
+* [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
+* [GUIContent](https://github.com/ElbyFross/wpf-handler/wiki/GUIContent)
+* [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
