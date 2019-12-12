@@ -1,11 +1,11 @@
-## Getting started
+### Getting started
 * [New controls overview](https://github.com/ElbyFross/wpf-handler/wiki/New-controls-overview)
 * [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
 * [Your first custom control]()
 * [Your first plugin]()
 * [Your first layout attribute]()
-
-## Auto layout
+***
+### Auto layout
 * [How it work](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-How-it-works)
 * [Attributes overiview](https://github.com/ElbyFross/wpf-handler/wiki/Layout-attributes-overivew)
 ***
@@ -13,8 +13,8 @@
 * [IGUIField](https://github.com/ElbyFross/wpf-handler/wiki/IGUIField)
 * [IGUIElement](https://github.com/ElbyFross/wpf-handler/wiki/IGUIElement)
 * [IGUILayoutOption](https://github.com/ElbyFross/wpf-handler/wiki/IGUILayoutOption)
-
-## Controls
+***
+### Controls
 * [FlatButton](https://github.com/ElbyFross/wpf-handler/wiki/FlatButton)
 * [CatalogButton](https://github.com/ElbyFross/wpf-handler/wiki/CatalogButton)
 * [FlatTextBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatTextBox)
@@ -28,3 +28,4 @@
 * [LogonScreen](https://github.com/ElbyFross/wpf-handler/wiki/LogonScreen)
 * [LogonPanel](https://github.com/ElbyFross/wpf-handler/wiki/LogonPanel)
 * [RegistrationPanel](https://github.com/ElbyFross/wpf-handler/wiki/RegistrationPanel)
+***
