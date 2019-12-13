@@ -128,7 +128,7 @@ public string country;
 
 # Links
 ### Projects
-*[ExamplePanelDescriptor](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Auto%20layout/ExamplePanelDescriptor)
+* [ExamplePanelDescriptor](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Auto%20layout/ExamplePanelDescriptor)
 
 ### Relative pages
 * [Binding the types to a control](https://github.com/ElbyFross/wpf-handler/wiki/Binding-the-types-to-a-control)
