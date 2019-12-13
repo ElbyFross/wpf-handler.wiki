@@ -5,10 +5,10 @@
 * [Your first plugin]()
 * [Your first layout attribute]()
 ***
-### Autolayout
+### Auto layout
 * [How it work](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-How-it-works)
 * [Attributes overiview](https://github.com/ElbyFross/wpf-handler/wiki/Layout-attributes-overivew)
-* [Binding the types to a control]https://github.com/ElbyFross/wpf-handler/wiki/Binding-the-types-to-a-control)
+* [Binding the types to a control](https://github.com/ElbyFross/wpf-handler/wiki/Binding-the-types-to-a-control)
 ***
 * [UIDescripotor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
 * [IGUIField](https://github.com/ElbyFross/wpf-handler/wiki/IGUIField)
