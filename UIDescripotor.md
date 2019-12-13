@@ -67,7 +67,12 @@ public enum SwitcherState
     Off
 }
 
+// Adding the space from the previous element.
+[Space(30)]
 // The member that will attached to the GUI.
+[Content("Highlight")]
+// Moving control panel to the center.
+[HorizontalAlign(Alignment = HorizontalAlignment.Center)]
 public SwitcherState state = SwitcherState.Off;
 ```
 
@@ -119,6 +124,7 @@ public string country;
 
 # Links
 ### Projects
+*[ExamplePanelDescriptor](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Auto%20layout/ExamplePanelDescriptor)
 
 ### Relative pages
 * [Binding the types to a control](https://github.com/ElbyFross/wpf-handler/wiki/Binding-the-types-to-a-control)
