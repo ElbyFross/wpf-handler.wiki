@@ -69,10 +69,14 @@ public enum SwitcherState
 
 // Adding the space from the previous element.
 [Space(30)]
-// The member that will attached to the GUI.
+
+// Set the content for the `state` element.
 [Content("Highlight")]
-// Moving control panel to the center.
+
+// Moving the next UI element to the center.
 [HorizontalAlign(Alignment = HorizontalAlignment.Center)]
+
+// Defining the SwitcherState member.
 public SwitcherState state = SwitcherState.Off;
 ```
 
