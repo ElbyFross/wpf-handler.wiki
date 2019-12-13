@@ -26,7 +26,7 @@ using WpfHandler.UI.AutoLayout;
 
 Now declare the class, that will inherit the **Descriptor**.
 ```
-public class ExamplePanelDescriptor : UIDescriptor
+public class ExampleDescriptor: UIDescriptor
 {
    // Here will be declared members.
 }
@@ -36,7 +36,7 @@ Let's add the common collor for foreground property of the elements.
 The [IGUILayoutOption](https://github.com/ElbyFross/wpf-handler/wiki/IGUILayoutOption) arguments applied to the class will affect all the elements.
 ```
 [Foreground("WhiteSmoke")]
-public class ExamplePanelDescriptor : UIDescriptor
+public class ExampleDescriptor: UIDescriptor
 ...
 ```
 
@@ -93,7 +93,7 @@ private void ExamplePanelDescriptor_Loaded(UIDescriptor obj)
     stateField.ValueChanged += delegate (IGUIField objw)
     {
         // Do someting.
-    }
+    };
 }
 ```
 Now you know how to make your UI more interactive and how to get the generated GUI elements from the code behind.
@@ -104,7 +104,7 @@ It's time to make you more structured and ergonomic. For that we will add the `H
 ```
 // Defining the default title for header.
 // Adding `pi_loc` as the localization key for that header.
-[Header(Default Personal info", null, "pi_loc")]
+[Header("Default Personal info", null, "pi_loc")]
 public string firstName = "";
 public string lastName = "";
 
@@ -112,7 +112,7 @@ public string lastName = "";
 // In case of skip the End the next header and its relative
 // elements will be added as subgroup of the previous header.
 [EndGroupAttribute]
-[Header(Advanced", null, "adv_lov")]
+[Header("Advanced", null, "adv_lov")]
 public string city;
 public string country;
 ```
