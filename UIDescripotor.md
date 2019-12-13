@@ -76,11 +76,11 @@ For that in the construtor we shold subscribe on the `Loaded` event, that will o
 
 In the loaded callback we looking for the UI element binded to the `state` member. After receiving the instance we can subscribe on the `IGUIField.ValueChanged` event to handle UI update.
 ```
-// Descripotr costructor.
+// Descriptor's costructor.
 public ExamplePanelDescriptor()
 {
     // Subscribing on the event that occurs when UI based on that descriptor will be loaded.
-    Loaded += ExamplePanelDescriptor;
+    Loaded += ExamplePanelDescriptor_Loaded;
 }
 
 // Callback that occurs whe UI is ready.
