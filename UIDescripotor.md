@@ -5,8 +5,55 @@ In such class you can define your
 # Remarks
 * Some **ILayoutOption** attributes can be applied to the derived class. In that case they will applied to the every declared member (if the member is compatible).
 * A class derived from the **UIDescriptor** can containes **nested UIDescriptor members**. Such members will be shifted by horizontal and applied as the sub layouts **in case if their types haven't binded controls**.
+* Members of the descriptor have unstable order in case if you use not only fields/proprties members but the both at the same time. In that case you should define the order of every member by the [Order attribute](https://github.com/ElbyFross/wpf-handler/wiki/Order-Attribute).
+* For be the part of autolayout a **IGUIField** element must be defined into the handler like a binded to the some types.
+The default Type to IGUIField bindings you can find [here](https://github.com/ElbyFross/wpf-handler/wiki/Types-binded-to-control).   
 
-# Examples
+# Example
+In that example we will consider the siple UI panle descriptor.
+
+Let's declare used namespaces.
+Here provided the recommended using heder for the every class derived from the **UIDescripotor**
+```
+using System.Collections.Generic;
+using System.Windows.Controls;
+using WpfHandler.UI.AutoLayout.Configuration;
+using WpfHandler.UI.AutoLayout.Controls;
+using WpfHandler.UI.AutoLayout.Options;
+using WpfHandler.UI.AutoLayout;
+```
+
+Now declare the class, that will inherit the **Descriptor**.
+```
+public class ExamplePanelDescriptor : UIDescriptor
+{
+   // Here will be declared members.
+}
+```
+
+Let's add the common collor for foreground property of the elements.
+The [IGUILayoutOption](https://github.com/ElbyFross/wpf-handler/wiki/IGUILayoutOption) arguments applied to the class will affect all the elements.
+```
+[Foreground("WhiteSmoke")]
+public class ExamplePanelDescriptor : UIDescriptor
+...
+```
+
+Declare the few simple elements into the class bounds.
+```
+// Prperty that will attached to the UI like the string field.
+[Order(100)]
+public string stringField = "sample text";
+
+// Prperty that will attached to the UI like the int field.
+[Order(200)]
+public int IntProperty { get; set; } = 0;
+```
+The order attribute defines the position of the element into the UI elements colleciton.
+> In case if all the members of the descriptor is fields only (or properties only) the Order attribute is unnecessary, because elements can be sorted by declaring order. In other case order will be unstable and should be redefined.
+
+> The good practice in defining of the orders is use the numbers multiplied to 100 or 1000. That allow you to insert other members in future without affecting old ones.
+
 ```
 using System.Collections.Generic;
 using System.Windows.Controls;
