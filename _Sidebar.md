@@ -6,7 +6,7 @@
 * [Your first layout attribute]()
 ***
 ### Auto layout
-* [How it work](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-How-it-works)
+* [About](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-About)
 * [Attributes overiview](https://github.com/ElbyFross/wpf-handler/wiki/Layout-attributes-overivew)
 * [Binding the types to a control](https://github.com/ElbyFross/wpf-handler/wiki/Binding-the-types-to-a-control)
 ***
