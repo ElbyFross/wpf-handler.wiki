@@ -18,15 +18,21 @@ All a text content resources storing as not encrypted XAML dictionaries and can 
 
 That provides to your products the easy way to be localized by community members or any other non engineers staff ( localization bureau, etc. ).
 
+[More about..](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-About)
+
 ### Modern UI controls
 The WPFH has a collection of the common controls that has a modern view. All the controls allow to modify them styles at runtime by external XAML dictionaries. That opens to you and your community an opportunity to create a different themes of your application without requirements to modify the source.
 
 Included animation controllers allow you to add a dynamic to the UI without bothering about timelines, shaders, effects, etc. All animations work from the box and not require any knowledge about how them work. 
 
+[More about..](https://github.com/ElbyFross/wpf-handler/wiki/localization)
+
 ### The auto layout system
 With build-in auto-layout system will be enough just to define your fields and properties in the class\structure and share an instance to the UI specialised control. 
 
 The wide library of modifying attributes for affecting generating UI allow you make a complex layout by using a simple marks. 
+
+[More about..](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-About)
 
 ### The standardized plugins system
 Extend your application by plugins via build-in management features.
