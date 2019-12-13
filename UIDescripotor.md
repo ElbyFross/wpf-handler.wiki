@@ -120,7 +120,7 @@ public string lastName = "";
 // Set the end of the group started by previous header.
 // In case of skip the End the next header and its relative
 // elements will be added as subgroup of the previous header.
-[EndGroupAttribute]
+[EndGroup]
 [Header("Advanced", null, "adv_lov")]
 public string city;
 public string country;
