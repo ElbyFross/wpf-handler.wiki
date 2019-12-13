@@ -5,9 +5,9 @@ In such class you can define your
 # Remarks
 * Some **ILayoutOption** attributes can be applied to the derived class. In that case they will applied to the every declared member (if the member is compatible).
 * A class derived from the **UIDescriptor** can containes **nested UIDescriptor members**. Such members will be shifted by horizontal and applied as the sub layouts **in case if their types haven't binded controls**.
-* Members of the descriptor have unstable order in case if you use not only fields/proprties members but the both at the same time. In that case you should define the order of every member by the [Order attribute](https://github.com/ElbyFross/wpf-handler/wiki/Order-Attribute).
+* Members of the descriptor have unstable order in case if you use not only fields/proprties members but the both at the same time. In that case you should define the order of every member by the [Order attribute](https://github.com/ElbyFross/wpf-handler/wiki/Order-Attribute). Members without attribute will be handled after ordered group.
 * For be the part of autolayout a **IGUIField** element must be defined into the handler like a binded to the some types.
-The default Type to IGUIField bindings you can find [here](https://github.com/ElbyFross/wpf-handler/wiki/Types-binded-to-control).   
+The default Type to IGUIField bindings you can find [here](https://github.com/ElbyFross/wpf-handler/wiki/Binding-the-types-to-a-control).   
 
 # How to use
 ## Capter 1 : A simple descriptor
@@ -99,139 +99,30 @@ private void ExamplePanelDescriptor_Loaded(UIDescriptor obj)
 Now you know how to make your UI more interactive and how to get the generated GUI elements from the code behind.
 
 
-## Capterr 3: Headers
+## Chapter 3: Headers
 It's time to make you more structured and ergonomic. For that we will add the `Header` attributes to the members.
 ```
-[Header(Default Personal info", "pi_localization")]
+// Defining the default title for header.
+// Adding `pi_loc` as the localization key for that header.
+[Header(Default Personal info", null, "pi_loc")]
 public string firstName = "";
 public string lastName = "";
-```
-```
-using System.Collections.Generic;
-using System.Windows.Controls;
-using WpfHandler.UI.AutoLayout.Configuration;
-using WpfHandler.UI.AutoLayout.Controls;
-using WpfHandler.UI.AutoLayout.Options;
-using WpfHandler.UI.AutoLayout;
 
-namespace Example.UIDescriptors
-{
-    // Defining the common foreground color for all element of that layout.
-    [Foreground("WhiteSmoke")]
-
-    // Defining properties of all autolayout elements in that layout.
-    [AutoCollectionProperties(BackplateBackground = "#00A8E8", // Defining the backpate callor.
-                              SpliterColor = "#007ea7", // Defining the spliters callor.
-                              CornerRadius = 2)] // Changing the default corners radius.
-    public class LayoutPropertiesPanel : UIDescriptor
-    {
-        public enum Modes
-        {
-            Normal,
-            Advanced,
-            Pro
-        }
-
-        public enum State
-        {
-            On,
-            Off
-        }
-
-        public string disorderedField = "s-ad2";
-
-        [Order(0)]
-        public string a = "abs";
-
-        [Order(10)]
-        [EndGroup]
-        [Header("Test header", "testheader")]
-        public string testString2 = "field one";
-
-        [Order(20)]
-        [Space]
-        [Content("TEST CUSTOM")]
-        public string TestStringProp { get; set; } = "prop test 2";
-
-        [Order(30)]
-        [Height(40)]
-        [LabelWidth(50)]
-        public float testFloat = 4;
-
-
-        [Order(110)]
-        [EndGroup]
-        [Header("TEST HEADER 2", "testheader2", DefaultState = false)]
-        public float testFloat223sd = 4;
-
-        [Foreground("Yellow")]
-        public Modes enumField = Modes.Advanced;
-
-        [Content]
-        [Orientation(Orientation.Horizontal)]
-        public Modes enumFieldRaw = Modes.Pro;
-
-        [Orientation(Orientation.Horizontal)]
-        [Content("STATE")]
-        [Content("Enabled")]
-        public State state = State.Off;
-
-        [EndGroup]
-        [Header("Collections test", "testheader2")]
-        [Order(-3)]
-        public List<object> objCollection = new List<object>();
-
-        [Order(-2)]
-        [AutoCollectionProperties(RemoveButtonVisibile = false, CornerRadius = 2)]
-        public List<int> intCollection = new List<int>();
-
-        [Order(-1)]
-        [AutoCollectionProperties(
-            BackplateBackground = "WhiteSmoke",
-            SpliterColor = "LightGray",
-            SplitersDraw = false)]
-        public string[] stringArray = new string[] { "1", "2", "3", "4", "5" };
-
-        public List<object> callbackHandling = new List<object>();
-
-        public LayoutPropertiesPanel()
-        {
-            // Adding the complex collection of the controls to the collectio nview.
-            objCollection.Add(Modes.Pro);
-            objCollection.Add(43);
-            objCollection.Add("String");
-
-            // Subscribing to the loading event.
-            Loaded += LayoutPropertiesPanel_Loaded;
-        }
-
-        // Occurs when root control is loaded.
-        private void LayoutPropertiesPanel_Loaded(UIDescriptor obj)
-        {
-            // Getting the field binded to the member.
-            var field = GetFieldByMember("callbackHandling");
-
-            // Casting the field to the AutoCollection.
-            var ac = field as WpfHandler.UI.Controls.AutoCollection;
-
-
-            // Overriding the default OnAdd callback.
-            ac.OnAddClick += delegate (object sender)
-            {
-                System.Windows.MessageBox.Show("Custom add");
-            };
-
-            // Overriding the default OnRemove callback.
-            ac.OnRemoveClick += delegate (object sender)
-            {
-                System.Windows.MessageBox.Show("Custom remove");
-            };
-        }
-    }
-}
+// Set the end of the group started by previous header.
+// In case of skip the End the next header and its relative
+// elements will be added as subgroup of the previous header.
+[EndGroupAttribute]
+[Header(Advanced", null, "adv_lov")]
+public string city;
+public string country;
 ```
 
 # Links
 ### Projects
 
 ### Relative pages
+* [Binding the types to a control](https://github.com/ElbyFross/wpf-handler/wiki/Binding-the-types-to-a-control)
+* [IGUILayoutOption](https://github.com/ElbyFross/wpf-handler/wiki/IGUILayoutOption)
+* [Layout attributes overivew](https://github.com/ElbyFross/wpf-handler/wiki/Layout-attributes-overivew)
+* [Header attribute](https://github.com/ElbyFross/wpf-handler/wiki/Header-attribute)
+* [Order attribute](https://github.com/ElbyFross/wpf-handler/wiki/Order-Attribute)
