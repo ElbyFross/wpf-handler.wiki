@@ -52,7 +52,7 @@ You simply remind to localizers that it’s enough to copy the source dictionary
 
 # Links
 ### Projects
-* [Autolayout UI Example]()
+* [Autolayout UI Example](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Auto%20layout/ExamplePanelDescriptor)
 
 ### Relative pages
 * [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
