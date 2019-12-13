@@ -20,6 +20,7 @@
 * [CatalogButton](https://github.com/ElbyFross/wpf-handler/wiki/CatalogButton)
 * [FlatTextBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatTextBox)
 * [FlatPasswordBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatPasswordBox)
+* [SelectableFlatButton](https://github.com/ElbyFross/wpf-handler/wiki/SelectableFlatButton)
 * [FlatTogglesGroup](https://github.com/ElbyFross/wpf-handler/wiki/FlatTogglesGroup) 
 * [AutoCollection](https://github.com/ElbyFross/wpf-handler/wiki/AutoCollection) 
 * [SelectableGrid](https://github.com/ElbyFross/wpf-handler/wiki/SelectableGrid)
