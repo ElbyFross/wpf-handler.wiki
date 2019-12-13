@@ -1,6 +1,7 @@
 ## Navigation elements
 * [FlatButton](https://github.com/ElbyFross/wpf-handler/wiki/FlatButton) - the animated text button with a modern view.
 * [CatalogButton](https://github.com/ElbyFross/wpf-handler/wiki/CatalogButton) - the button control used into catalog views.
+* [SelectableFlatButton](https://github.com/ElbyFross/wpf-handler/wiki/SelectableFlatButton) - the button control that has a state Enable\Disable state. Can be included to the UI groups to control the state relative to other groups members.
 
 ## Input elements
 * [FlatTextBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatTextBox) - the text field that allow to input `float`, `double` and `string` values.
