@@ -61,14 +61,14 @@ In that example we will modify previous one and add a new markups and elements.
 List start form adding the switcher that will do something.
 ```
 // The enum that will be used as the source for the toggle element.
-enum SwitcherState
+public enum SwitcherState
 {
     On,
     Off
 }
 
 // The member that will attached to the GUI.
-public SwitcherState state == SwitcherState.Off;
+public SwitcherState state = SwitcherState.Off;
 ```
 
 Now we'll add the handler that will react on the state changes.
