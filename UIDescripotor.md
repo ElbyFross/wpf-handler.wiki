@@ -9,8 +9,8 @@ In such class you can define your
 * For be the part of autolayout a **IGUIField** element must be defined into the handler like a binded to the some types.
 The default Type to IGUIField bindings you can find [here](https://github.com/ElbyFross/wpf-handler/wiki/Types-binded-to-control).   
 
-# Example
-### Capter 1 : A simple descriptor
+# How to use
+## Capter 1 : A simple descriptor
 In that example we will consider a simple UI panel descriptor.
 
 Let's declare used namespaces.
@@ -55,7 +55,7 @@ The order attribute defines the position of the element into the UI elements col
 
 > The good practice in defining of the orders is use the numbers multiplied to 100 or 1000. That allow you to insert other members in future without affecting old ones.
 
-### Chapter 2 : A complex descriptor
+## Chapter 2 : A complex descriptor
 In that example we will modify previous one and add a new markups and elements.
 
 List start form adding the switcher that will do something.
@@ -99,7 +99,7 @@ private void ExamplePanelDescriptor_Loaded(UIDescriptor obj)
 Now you know how to make your UI more interactive and how to get the generated GUI elements from the code behind.
 
 
-### Capterr 3: Headers
+## Capterr 3: Headers
 It's time to make you more structured and ergonomic. For that we will add the `Header` attributes to the members.
 ```
 [Header(Default Personal info", "pi_localization")]
