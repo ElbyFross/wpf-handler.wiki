@@ -10,7 +10,8 @@ In such class you can define your
 The default Type to IGUIField bindings you can find [here](https://github.com/ElbyFross/wpf-handler/wiki/Types-binded-to-control).   
 
 # Example
-In that example we will consider the siple UI panle descriptor.
+### Capter 1 : A simple descriptor
+In that example we will consider a simple UI panel descriptor.
 
 Let's declare used namespaces.
 Here provided the recommended using heder for the every class derived from the **UIDescripotor**
@@ -54,6 +55,57 @@ The order attribute defines the position of the element into the UI elements col
 
 > The good practice in defining of the orders is use the numbers multiplied to 100 or 1000. That allow you to insert other members in future without affecting old ones.
 
+### Chapter 2 : A complex descriptor
+In that example we will modify previous one and add a new markups and elements.
+
+List start form adding the switcher that will do something.
+```
+// The enum that will be used as the source for the toggle element.
+enum SwitcherState
+{
+    On,
+    Off
+}
+
+// The member that will attached to the GUI.
+public SwitcherState state == SwitcherState.Off;
+```
+
+Now we'll add the handler that will react on the state changes.
+For that in the construtor we shold subscribe on the `Loaded` event, that will occurs when UI based on that descriptor will be ready to use.
+
+In the loaded callback we looking for the UI element binded to the `state` member. After receiving the instance we can subscribe on the `IGUIField.ValueChanged` event to handle UI update.
+```
+// Descripotr costructor.
+public ExamplePanelDescriptor()
+{
+    // Subscribing on the event that occurs when UI based on that descriptor will be loaded.
+    Loaded += ExamplePanelDescriptor;
+}
+
+// Callback that occurs whe UI is ready.
+private void ExamplePanelDescriptor_Loaded(UIDescriptor obj)
+{
+    // Receiving the IGUIField generated from the state member.
+    var stateField = GetFieldByMember("state");
+
+    // Subscribing on the state value changes.
+    stateField.ValueChanged += delegate (IGUIField objw)
+    {
+        // Do someting.
+    }
+}
+```
+Now you know how to make your UI more interactive and how to get the generated GUI elements from the code behind.
+
+
+### Capterr 3: Headers
+It's time to make you more structured and ergonomic. For that we will add the `Header` attributes to the members.
+```
+[Header(Default Personal info", "pi_localization")]
+public string firstName = "";
+public string lastName = "";
+```
 ```
 using System.Collections.Generic;
 using System.Windows.Controls;
