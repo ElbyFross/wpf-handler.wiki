@@ -1,9 +1,7 @@
 # Remarks
-The button contol that provides built-in animations and follow the common style of framework's controls.
-
-Implements the `ILable` interface that allow to be dinamycly localyzed by binding to the `GUIContent`.
-
-Handle the `FlatButton.Click` event to respond when the user clicks a `FlatButton`.
+* The button contol that provides built-in animations and follow the common style of framework's controls.
+* Implements the `ILable` interface that allow to bedynamically localized by binding to the `GUIContent`.
+* Handle the `FlatButton.Click` event to respond when the user clicks a `FlatButton`.
 
 # Examples
 ## XAML + Code behind
