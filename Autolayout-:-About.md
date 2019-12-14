@@ -28,7 +28,7 @@ After that, there is will be enough to connect the new descriptor to another win
 
 **Time costs:** It's about 1-5 minutes.
 
-**More information:** [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
+**More information:** [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor)
 ***
 **Problem:** Content has changed.
 
@@ -55,6 +55,6 @@ You simply remind to localizers that it’s enough to copy the source dictionary
 * [Autolayout UI Example](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Auto%20layout/ExamplePanelDescriptor)
 
 ### Relative pages
-* [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
+* [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor)
 * [GUIContent](https://github.com/ElbyFross/wpf-handler/wiki/GUIContent)
 * [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
