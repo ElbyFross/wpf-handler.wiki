@@ -11,4 +11,4 @@ Defining the `OnLayout` method that will be called by the handler to configure t
 ### Relative pages
 * [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor)
 * [Controls overview](https://github.com/ElbyFross/wpf-handler/wiki/New-controls-overview)
-* [A custom controls](https://github.com/ElbyFross/wpf-handler/wiki/A-custom-controls)
+* [A custom controls](https://github.com/ElbyFross/wpf-handler/wiki/Creating-a-custom-control)
