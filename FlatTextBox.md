@@ -3,7 +3,7 @@
 * Compatible with the autolayout conception via the [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor).
 * Implements the `ILable` interface that allow to be dinamycly localyzed by binding to the `GUIContent`.
 * Handle the `TextFieldControl.TextChanged` event to respond when the user changes a `TextFieldControl`.
-* Handle the `IGuiField.ValueChanged` event to respond when the user changes a `TextFieldControl`.
+* Handle the `IGUIField.ValueChanged` event to respond when the user changes a `TextFieldControl`.
 
 # Examples
 ## XAML + Code behind
