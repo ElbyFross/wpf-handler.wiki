@@ -10,7 +10,7 @@
 * [Attributes overiview](https://github.com/ElbyFross/wpf-handler/wiki/Layout-attributes-overivew)
 * [Binding the types to a control](https://github.com/ElbyFross/wpf-handler/wiki/Binding-the-types-to-a-control)
 ***
-* [UIDescripotor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescripotor)
+* [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor)
 * [IGUIField](https://github.com/ElbyFross/wpf-handler/wiki/IGUIField)
 * [IGUIElement](https://github.com/ElbyFross/wpf-handler/wiki/IGUIElement)
 * [IGUILayoutOption](https://github.com/ElbyFross/wpf-handler/wiki/IGUILayoutOption)
