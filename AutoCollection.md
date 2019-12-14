@@ -8,12 +8,45 @@
 * In case if the `source` has generic types, then the first one will be used as the default type for the list items during `OnAdd` callback handling. You can override that handler by subscribing the custom handler on the `AutoCollection.OnAddEvent`.
 
 # Examples
+## XAML only
+In that example we'll define the static array resource and apply it as the source of the `AutoCollection`.
+#### XAML
+Definig the array like a static resource.
+```
+<Window.Resources>
+   <x:Array Type="{x:Type sys:String}" x:Key="stringStaticArray">
+       <sys:String>A</sys:String>
+       <sys:String>B</sys:String>
+       <sys:String>C</sys:String>
+   </x:Array>
+</Window.Resources>
+```
+
+Applying the `stringStaticArray` as a value of the `AutoCollection` control.
+```
+<wpfh:AutoCollection Value="{StaticResource ResourceKey=stringStaticArray}"/>
+```
+
+## XAML + Code behind
+In that example we'll define the source of the `AutoCollection` defined at the **XAML** from the code behind.
+#### XAML
+```
+<wpfh:AutoCollection x:Name="collection" MaxHeight="200"/>
+```
+
+#### C#
+```
+// Binding the int collection to the second AutoCollection control.
+var intCollection = new List<int>(new int[] { 0, 20, 40, 60 });
+collection.Value = intCollection;
+```
+
 ## UIDescriptor
 In that example we'll consider the few case of the defining `AutoCollection` from the class derived from `UIDescriptor`.
 
 Look also: [Autolayout getting started](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-How-it-work)
 
-### C#
+#### C#
 ```
 // Declaring the int array member.
 
@@ -24,7 +57,9 @@ Look also: [Autolayout getting started](https://github.com/ElbyFross/wpf-handler
 // By default instiniated elements will be represented 
 // by `FlatTextBox` control with the `ValueMode` equal to `Mode.Int`.
 public int[] intArray = new int[]{0, 1, 2, 3, 4, 5};
+```
 
+```
 // The `List` member fully compatible with 
 // all features of the `AutoCollection` control.
 
@@ -50,6 +85,8 @@ Also we'll costomise the element properties and override the default `OnAddClick
 
 ### C#
 ```
+// Enum that will be used like a source for 
+// the toggle control.
 public enum Mode
 {
     Option1,
