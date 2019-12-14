@@ -103,3 +103,11 @@ private void ACExample_Loaded(UIDescriptor obj)
     };
 }
 ```
+
+#Links
+### Projects
+* [AutoCollectionExample](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Controls%20using/AutoCollectionExample)
+
+### Relative pages
+* [Autolayout getting started](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-How-it-work)
+* [Binding the types to a control](https://github.com/ElbyFross/wpf-handler/wiki/Binding-the-types-to-a-control)
