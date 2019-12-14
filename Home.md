@@ -9,7 +9,7 @@ The main idea of the product is reducing of requirements for developers experien
 ## Why you could use the WPF Handler into your product?
 The WPF Handler (WPFH next) has a lot of built-in features and systems that must be included to the any good application.
 
-The architecture of the framework based on the idia of total incapsulating of the background code from consumers strongly simplify develompent, maitainence and extension of apps powered by it. 
+The architecture of the framework based on the idea of total encapsulation of the internal processes from consumers significant simplify development, maintenance and extension of apps powered by it.
 
 ### The localization system
 The WPFH has build-in solution for plug-in based localization of an app. 
