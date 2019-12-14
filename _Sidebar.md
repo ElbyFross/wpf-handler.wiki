@@ -3,7 +3,7 @@
 * [Localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
 * [Creating custom controls](https://github.com/ElbyFross/wpf-handler/wiki/Creating-a-custom-control)
 * [Creating plugins](https://github.com/ElbyFross/wpf-handler/wiki/Creating-a-plugins)
-* [Creating custom layout attributes](hhttps://github.com/ElbyFross/wpf-handler/wiki/Creating-a-custom-layout-attribute)
+* [Creating custom layout attributes](https://github.com/ElbyFross/wpf-handler/wiki/Creating-a-custom-layout-attribute)
 ***
 ### Auto layout
 * [About](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-About)
