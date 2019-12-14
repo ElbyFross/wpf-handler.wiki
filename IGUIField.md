@@ -7,11 +7,29 @@ The interface that standardize bridging the UI to the code behind.
 * All the members bridging the types to the controls in the autolayout handler must implement `IGUIField` interface.
 
 # Controls that implement IGUIField
-* [FlatTextBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatTextBox)
-* [FlatPasswordBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatPasswordBox)
-* [FlatTogglesGroup](https://github.com/ElbyFross/wpf-handler/wiki/FlatTogglesGroup)
-* [AutoCollection](https://github.com/ElbyFross/wpf-handler/wiki/AutoCollection)
-* [Header](https://github.com/ElbyFross/wpf-handler/wiki/Header)
+[FlatTextBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatTextBox) 
+
+**Types:** String / Int32 / Single / Double
+
+***
+[FlatPasswordBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatPasswordBox) 
+
+**Types:** String
+
+***
+[FlatTogglesGroup](https://github.com/ElbyFross/wpf-handler/wiki/FlatTogglesGroup) 
+
+**Types:**  Enum / the index of element in custom collection 
+
+***
+[AutoCollection](https://github.com/ElbyFross/wpf-handler/wiki/AutoCollection) 
+
+**Types:**  IList
+
+***
+[Header](https://github.com/ElbyFross/wpf-handler/wiki/Header) 
+
+**Types:** Bool
 
 # Links
 ### Related pages
