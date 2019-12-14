@@ -44,7 +44,9 @@ public ACExample()
 ```
 
 Now let's add a collection with a flexible elements type.
-Also we'll costomise the element properties.
+Also we'll costomise the element properties and override the default `OnAddClick` handler by new one that add the new int field.
+
+> `flexibleCollection` has defined the `object` generic type. AutoCollection unable to instantiate the `IGUIField` for the `object` member by default. That could be fixed by registing the `object` competible `IGUIField` into the autolayout handler. [More about...](https://github.com/ElbyFross/wpf-handler/wiki/Binding-the-types-to-a-control)
 
 ### C#
 ```
@@ -55,7 +57,16 @@ public enum Mode
     Option3
 }
 
+// Redefining some collection options.
+[AutoCollectionProperties(
+    // Disabling splitters.
+    SplitersDraw = false,
 
+    // Disabling items drag.
+    DragAllowed = false,
+
+    // Disabling remove button.
+    RemoveButtonVisibile = false)]
 public List<object> flexibleCollection = new List<object>();
 
 public ACExample()
@@ -66,9 +77,29 @@ public ACExample()
    flexibleCollection.Add(Mode.Option1);
 
    // Adding the string field.
-   flexibleCollection.Add("examle text field");
+   flexibleCollection.Add("example text field");
 
    // Adding the double field.
    flexibleCollection.Add(2.0d); 
+
+
+
+   // Subsribing to the descriptor loading event.
+   Loaded += ACExample_Loaded;
+}
+
+// Occurs when descripto UI instiniated and ready to use.
+private void ACExample_Loaded(UIDescriptor obj)
+{
+    // Looking for the UI field binded to the `flexibleCollection` member.
+    var field = GetFieldByMember("flexibleCollection");
+    var collection = field as AutoCollection;
+
+    // Subscribing on the `Add item` event.
+    collection.OnAddClick += delegate (object sender)
+    {
+         // Adding the int field.
+         collection.Add(0);
+    };
 }
 ```
