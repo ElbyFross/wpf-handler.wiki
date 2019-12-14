@@ -6,8 +6,6 @@ Defining the `OnLayout` method that will be called by the handler to configure t
 * Normaly `OnLayout` receiving the `UIDescriptor` and `MemberInfo` like arguments.
 
 # Links
-### Projects
-
 ### Relative pages
 * [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor)
 * [Controls overview](https://github.com/ElbyFross/wpf-handler/wiki/New-controls-overview)
