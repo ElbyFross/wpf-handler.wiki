@@ -33,6 +33,8 @@ public partial class FlatTextBox : TextFieldControl, IGUIField
    // Control's code
 }
 ```
+
+Until the bond between the `FlatTextBox` and defined types will be overrided by an other `TypesCompatible` with the same type the all members of that types will be operated via `FlatTextBox` in case of handling by and auto layout.
 # Links
 ### Relative pages
 * [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor)
