@@ -23,7 +23,11 @@ For create the bond between a type and `IGUIField` you should define the `AutoLa
 Below provided an example of binding the [FlatTextBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatTextBox) control to the `int`, `float`, `double, and `string` types.
 #### C#
 ```
-[AutoLayout.Configuration.TypesCompatible(typeof(int), typeof(float), typeof(double), typeof(string))]
+[AutoLayout.Configuration.TypesCompatible(
+                          typeof(int), 
+                          typeof(float), 
+                          typeof(double), 
+                          typeof(string))]
 public partial class FlatTextBox : TextFieldControl, IGUIField
 {
    // Control's code
