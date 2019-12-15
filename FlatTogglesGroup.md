@@ -48,7 +48,7 @@ Declaring the brushes relative to the properties.
 
 # Links
 ### Projects
-
+* [TogglesGroupExample](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Controls%20using/TogglesGroupExample)
 ### Relative pages
 * [How to add localization](https://github.com/ElbyFross/wpf-handler/wiki/Localization)
 * [Palette management](https://github.com/ElbyFross/wpf-handler/wiki/palettemanagement)
