@@ -3,7 +3,7 @@ Attributes with the defined `IGUILayoutOption` interface can be applied to membe
 
 You could need your own layout option attributes to manage the properties of custom GUI fields, or for define the complex behavior for existing ones.
 
-* In case if a element is not suitable for your option then just end a handling. You mustn't throw `System.InvalidCastException`. Your attributes can be applied to the class derived from the `UIDescriptor`, in that case they will be called for every instantiated field not only for a certain one.
+* In case if a element is not suitable for your option you should end handling. You mustn't throw `System.InvalidCastException`. Your attributes can be applied to the class derived from the `UIDescriptor`, in that case they will be called for every instantiated field not only for a certain one.
 * Try to make attributes stable and prevent any reasons to cause throw. Inform the user about errors through the `MessageBox` or logs. Unstable UI can lead to losing user information or make an app impossible for use. A dropped layout option is a better solution than a crashed application.
 
 # Example
