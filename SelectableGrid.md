@@ -67,7 +67,9 @@ private void SeatsBlock_GridSelected(SelectableGrid obj)
 /// </summary>
 /// <param name="arg1">The grid that is a parent for a selected border.</param>
 /// <param name="arg2">A selected border.</param>
-private void SeatsBlock_BorderSelected(SelectableGrid arg1, SelectableGrid.ActiveBorder arg2)
+private void SeatsBlock_BorderSelected(
+                   SelectableGrid arg1, 
+                   SelectableGrid.ActiveBorder arg2)
 {
    // There you can add a code that will modify 
    // a source array by adding a new row/column.
