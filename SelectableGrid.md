@@ -10,8 +10,8 @@ The complex control that provides an API and UI controls for grid management. Th
 #### XAML
 ```
 <wpfHandler:SelectableGrid Name="seatsBlock" 
-                           SelectedBorderBackground="{DynamicResource ResourceKey=highlightsBackgroundT2}"
-                           SelectedGridBackground="{DynamicResource ResourceKey=highlightsBackgroundT1}"
+                           SelectedBorderBackground="#DBDBDB"
+                           SelectedGridBackground="#DBDBDB"
                            CellSize="{Binding CellSize}"
                            CellsSpace="{Binding CellsSpace}"/>
 ```
