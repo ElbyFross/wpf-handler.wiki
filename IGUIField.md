@@ -5,6 +5,7 @@ The interface that standardize bridging the UI to the code behind.
 * Handle the `IGUIField.ValueChanged` event to respond when the user changes a control's value.
 * In case if control with implemented `IGUIField` interface been instiniated by autolayout handler then normaly you can get access to the binded member via `IGUIField.BindedMember`.
 * All the members bridging the types to the controls in the autolayout handler must implement `IGUIField` interface.
+* Implements `IGUIElement` interface,
 
 # Controls that implement IGUIField
 [FlatTextBox](https://github.com/ElbyFross/wpf-handler/wiki/FlatTextBox) 
@@ -35,3 +36,4 @@ The interface that standardize bridging the UI to the code behind.
 ### Related pages
 * [UIDescriptor](https://github.com/ElbyFross/wpf-handler/wiki/UIDescriptor)
 * [Controls overview](https://github.com/ElbyFross/wpf-handler/wiki/New-controls-overview)
+* [IGUIElement](https://github.com/ElbyFross/wpf-handler/wiki/IGUIElement)
