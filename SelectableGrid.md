@@ -40,8 +40,8 @@ public GridUsingControl()
 /// <summary>
 /// Set a new data to UI element. 
 /// </summary>
-/// <param name="x">X coordinate of data element.</param>
-/// <param name="y">Y coordinate of data element.</param>
+/// <param name="x">An X coordinate of a data element.</param>
+/// <param name="y">An Y coordinate of a data element.</param>
 /// <returns>instiniated element.</returns>
 public UIElement UpdateDataElementHandler(int x, int y)
 {
