@@ -6,7 +6,7 @@ The following code show and example where we will manage the two panales via the
 
 In that example we should mean that you have some `UserControl` panles that would be operated by the switcher.
 Also we skip the code relative to the declaration, initialization, and management the panels order.
-You could find example project by [this link](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Controls%20using/SwitchPanelExample)
+You could find an example project by [this link](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Controls%20using/SwitchPanelExample).
 
 Defining a `SwitchPanel` at a xaml file of the example control.
 * Define a name of the control to get access from the code behind.
