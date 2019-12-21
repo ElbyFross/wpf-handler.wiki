@@ -4,6 +4,8 @@
 * [Creating custom controls](https://github.com/ElbyFross/wpf-handler/wiki/Creating-a-custom-control)
 * [Development of plugins](https://github.com/ElbyFross/wpf-handler/wiki/Development-of-plugins)
 * [Creating custom layout attributes](https://github.com/ElbyFross/wpf-handler/wiki/Creating-a-custom-layout-attribute)
+* [Animations overview](https://github.com/ElbyFross/wpf-handler/wiki/Animations-overview)
+* [Effects overview](https://github.com/ElbyFross/wpf-handler/wiki/Effects-overview)
 ***
 ### Auto layout
 * [About](https://github.com/ElbyFross/wpf-handler/wiki/Autolayout-:-About)
