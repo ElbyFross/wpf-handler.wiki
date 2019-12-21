@@ -1,6 +1,8 @@
 # Remarks
 The view that provides the API for management child panels. Provides a collection of switch animations. Controls attachment \ detachment of panels from UI for optimisation of performance.
 
+* Waits till the element will loaded before start switch.
+
 # Example 
 The following code show and example where we will manage the two panales via the `SwitchPanel`.
 
