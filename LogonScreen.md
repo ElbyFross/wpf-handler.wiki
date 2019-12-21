@@ -65,7 +65,7 @@ private void LogonScreen_RegPanel_CancelCallback(object sender, RoutedEventArgs 
 
 # Links
 ### Projects
-* [LogonScreen](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Controls%20using/LogonScreen)
+* [LogonScreenExample](https://github.com/ElbyFross/wpf-handler/tree/Examples/Examples/Controls%20using/LogonScreen)
 
 ### Relative pages
 * [RegistrationPanel](https://github.com/ElbyFross/wpf-handler/wiki/RegistrationPanel)
