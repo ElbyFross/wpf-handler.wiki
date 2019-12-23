@@ -96,4 +96,4 @@ Now you can compile the **DLL** and copy it to the `plugins` folder pf the main 
 
 # Links
 #### Projects
-* [Plugin examples](https://github.com/ElbyFross/wpf-handler/tree/master/Examples/Plugins)
+* [Plugin examples](https://github.com/ElbyFross/wpf-handler/tree/master/Examples/Plugins) - the main app and few primitive plugins.
