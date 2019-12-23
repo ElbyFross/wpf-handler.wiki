@@ -62,6 +62,37 @@ Now your main app has a `CatalogView` that will show a formatted list of all loa
 
 
 ## Example plugin
+A following example will show a way to create a plugin that will be auto loaded and bind to the `CatalogView` of the `MainApp`
+
+1. Create new `UserControl` project.
+2. Add a reference to the `WpfHandler` to the project.
+3. Create a `UserControl` that will be a main window for your plugins. That control will be shown into the `canvas` panel.
+4. Open a **cs** file of yout control.
+5. Define `WpfHandler.Plugins` as `using`.
+6. Implement `IPlugin` interface to your class.
+```
+// Metadata that will be bond to a relative CatalogButton.
+public MenuItemMeta Meta { get; set; } = new MenuItemMeta()
+{
+    // The name of the plugin in case if localized data not found.
+    defaultTitle = "Sub plugin",
+
+    // Domain of the plugin into the hierarchy.
+    domain = "1_main",
+
+    // The key from that will be looked into the localization dictionaries.
+    titleDictionaryCode = "1spdc"
+};
+
+public void OnStart(object sender)
+{
+    // Request changing of GUI.
+    API.OpenGUI(this);
+}
+```
+7. Add your plugins UI to the XAML file.
+
+Now you can compile the **DLL** and copy it to the `plugins` folder pf the main app. Create the folder manualy or it will be created after first start of application.
 
 # Links
 #### Projects
