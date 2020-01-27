@@ -1,5 +1,5 @@
 # Nice to meet you!
-Hi, I am [Volodymyr Podshyvalov](https://www.linkedin.com/in/podshyvalov/), the lead developer of the **DNF** framework. 
+Hi, I am [Volodymyr Podshyvalov](https://www.linkedin.com/in/podshyvalov/), the lead developer of the **WPFH** framework. 
 I am really glad to see you considering about contribution! 
 
 In that article I'll try to explain product expenses and the ways available for contribution.
@@ -15,9 +15,9 @@ So how you could help?
 | Way to contribute | Description |
 | :---: | --- |
 | Set the **Star** | The simplest action but still very helpful. Any your activity shows to possible sponsors that the project is relevant. |
-| Share | Maybe you have colleagues that can be interested in using the **DNF**. Than more developers using the framework then more support it has, then more usable it becomes for everyone. |
+| Share | Maybe you have colleagues that can be interested in using the **WPFH**. Than more developers using the framework then more support it has, then more usable it becomes for everyone. |
 | Translation | If you know the some popular language that's would be awesome contribution if you'll help with translation of the documentation and wiki. |
-| Tutorials | Maybe you already find out a good practice to use the **DNF**. Would be really cool if you'll share your experience to community. |
+| Tutorials | Maybe you already find out a good practice to use the **WPFH**. Would be really cool if you'll share your experience to community. |
 | Enginiring | You are talented engineer? So you may consider contribution of your experience by providing a new features for the framework.|
 
 ## Which features will be useful but not too complex with implementation?
