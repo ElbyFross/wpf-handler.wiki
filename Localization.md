@@ -2,7 +2,7 @@
 ## The logic schema
 `Lable` **<** `GUIContent` **<** `RAM: Loaded ".lang." dictionaries` **<** `File system: Localization files`
 
-* **Lable** -a control that implements `WpfHandler.UI.Controls.ILable` interface.
+* **Label** -a control that implements `WpfHandler.UI.Controls.ILabel` interface.
 * **GUIContent** - an instance of the `WpfHandler.UI.GUIContent` class that contains localization code forwarding to resource with localized lable content.
 * **RAM: Loaded ".lang." dictionaries** - loaded localization files for a certain culture. 
 * **File system: Localization files** - collection of dictionaries for different cultures that contain some localized content.
